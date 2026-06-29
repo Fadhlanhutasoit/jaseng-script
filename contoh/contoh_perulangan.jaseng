@@ -1,0 +1,37 @@
+# Contoh perulangan (loop) nang JasengScript
+
+# For loop - Kanggo
+ngomong("=== Kanggo Loop ===")
+kanggo (i nang rentang(5)) {
+    ngomong(i)
+}
+
+# While loop - Selagi
+ngomong("=== Selagi Loop ===")
+counter = 0
+selagi (counter < 3) {
+    ngomong("Counter:")
+    ngomong(counter)
+    counter = counter + 1
+}
+
+# Loop lan mandeg (break)
+ngomong("=== Loop lan Mandeg ===")
+x = 0
+selagi (x < 10) {
+    nek (x == 5) {
+        ngomong("Mandeg nang 5!")
+        mandeg
+    }
+    ngomong(x)
+    x = x + 1
+}
+
+# Loop lan terus_bae (continue)
+ngomong("=== Loop lan Terus Bae ===")
+kanggo (j nang rentang(5)) {
+    nek (j == 2) {
+        terus_bae
+    }
+    ngomong(j)
+}

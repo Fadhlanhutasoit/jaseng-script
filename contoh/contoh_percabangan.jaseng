@@ -1,0 +1,23 @@
+# Contoh percabangan (if/elif/else) nang JasengScript
+
+umur = 20
+
+nek (umur >= 60) {
+    ngomong("Wis sepuh tenan!")
+} nek_maneh (umur >= 17) {
+    ngomong("Wis gedhe kowe mah")
+} liyane {
+    ngomong("Bocah cilik isih kowe mah")
+}
+
+# Tes nested if
+nilai = 85
+nek (nilai >= 90) {
+    ngomong("A - Apik tenan!")
+} nek_maneh (nilai >= 80) {
+    ngomong("B - Apik!")
+} nek_maneh (nilai >= 70) {
+    ngomong("C - Lumayan lah")
+} liyane {
+    ngomong("D - Kudu sinau maneh!")
+}

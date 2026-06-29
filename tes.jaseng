@@ -1,0 +1,18 @@
+# Tes dasar JasengScript 
+# Fungsi Faktorial (Rekursif)
+
+gawe faktorial(n) {
+    nek (n <= 1) {
+        balekaken 1
+    }
+    balekaken n * faktorial(n - 1) 
+}
+
+ngomong("Mimiti uji coba JasengScript...")
+hasil = faktorial(5)
+ngomong("Faktorial 5 yaiku:")
+ngomong(hasil)
+
+kanggo (i nang rentang(3)) {
+    ngomong(i)
+}

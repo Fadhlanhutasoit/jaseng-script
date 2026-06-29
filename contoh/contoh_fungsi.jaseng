@@ -1,0 +1,31 @@
+# Contoh fungsi nang JasengScript
+
+# Fungsi sederhana
+gawe salam(jeneng) {
+    ngomong("Assalamu'alaikum, ")
+    ngomong(jeneng)
+}
+
+# Fungsi lan return value
+gawe kuadrat(n) {
+    balekaken n * n
+}
+
+# Fungsi rekursif (Fibonacci)
+gawe fibonacci(n) {
+    nek (n <= 0) {
+        balekaken 0
+    }
+    nek (n == 1) {
+        balekaken 1
+    }
+    balekaken fibonacci(n - 1) + fibonacci(n - 2)
+}
+
+# Panggil fungsi-fungsi
+salam("Rafly")
+ngomong("Kuadrat 7:")
+ngomong(kuadrat(7))
+
+ngomong("Fibonacci ka-8:")
+ngomong(fibonacci(8))

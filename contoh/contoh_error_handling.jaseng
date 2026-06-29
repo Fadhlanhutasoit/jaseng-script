@@ -1,0 +1,12 @@
+# Contoh error handling nang JasengScript
+
+cobaken {
+    x = 10
+    hasil = x + 5
+    ngomong("Hasil:")
+    ngomong(hasil)
+} kajaba Error dadi e {
+    ngomong("Ana kesalahan bro!")
+} akhire {
+    ngomong("Program wis rampung.")
+}

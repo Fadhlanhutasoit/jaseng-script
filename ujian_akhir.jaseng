@@ -1,0 +1,37 @@
+# ===========================================
+# JasengScript - Ujian Akhir (Komprehensif)
+# Nunjukaken sadaya fitur kompilator
+# ===========================================
+
+# Fase 1: Fungsi sederhana
+gawe tambah(a, b) {
+    balekaken a + b
+}
+
+# Fase 2: Main program
+gawe main() {
+    ngomong("=== Ujian Akhir JasengScript ===")
+    
+    # Tes While Loop
+    angka_awal = 1
+    selagi (angka_awal <= 3) {
+        ngomong("Iterasi ka-")
+        ngomong(angka_awal)
+        angka_awal = angka_awal + 1
+    }
+
+    # Tes Constant Folding (Optimasi)
+    tes_optimasi = 10 * 5 + 2
+    nek (tes_optimasi > 50) {
+        ngomong("Optimasi Matematika Sukses!")
+    } liyane {
+        ngomong("Gagal Optimasi")
+    }
+
+    # Tes Pemanggilan Fungsi
+    hasil = tambah(10, 20)
+    ngomong("Hasil Tambah:")
+    ngomong(hasil)
+}
+
+main()

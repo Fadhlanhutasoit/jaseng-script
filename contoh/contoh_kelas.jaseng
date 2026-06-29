@@ -1,0 +1,27 @@
+# Contoh kelas (OOP) nang JasengScript
+
+kelas Jalma {
+    gawe __init__(ingsun, jeneng, umur) {
+        ingsun.jeneng = jeneng
+        ingsun.umur = umur
+    }
+
+    gawe salam(ingsun) {
+        ngomong("Assalamu'alaikum! Jeneng kula ")
+        ngomong(ingsun.jeneng)
+    }
+}
+
+kelas Mahasiswa(Jalma) {
+    gawe __init__(ingsun, jeneng, umur, jurusan) {
+        sepuh().__init__(jeneng, umur)
+        ingsun.jurusan = jurusan
+    }
+
+    gawe info(ingsun) {
+        ngomong("Mahasiswa:")
+        ngomong(ingsun.jeneng)
+        ngomong("Jurusan:")
+        ngomong(ingsun.jurusan)
+    }
+}
